@@ -15,10 +15,70 @@
 
 /* Print Stylesheet for Formal Learning Evidence PDF export */
 @media print {
+  @page {
+    size: letter;
+    margin: 14mm;
+  }
+
+  html,
   body {
     background: white !important;
-    color: black !important;
-    font-size: 11pt;
+    color: #0f172a !important;
+    font-size: 10pt;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  .print-modal-backdrop {
+    position: static !important;
+    inset: auto !important;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    overflow: visible !important;
+  }
+
+  .print-modal-dialog {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    height: auto !important;
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    background: white !important;
+  }
+
+  .print-modal-body {
+    overflow: visible !important;
+    max-height: none !important;
+    height: auto !important;
+    padding: 0 !important;
+    background: white !important;
+    color: #0f172a !important;
+  }
+
+  table {
+    border-collapse: collapse;
+    page-break-inside: auto;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .no-print {
@@ -30,10 +90,12 @@
   }
 
   .print-break-before {
+    break-before: page;
     page-break-before: always;
   }
 
   .print-avoid-break {
+    break-inside: avoid;
     page-break-inside: avoid;
   }
 
